@@ -1,0 +1,2 @@
+# Stay on OpenCV 4: OpenCV 5 cannot read the Caffe and TensorFlow models of this project.
+opencv-python==4.14.0.94
